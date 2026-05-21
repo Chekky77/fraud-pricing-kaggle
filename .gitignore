@@ -1,0 +1,22 @@
+# Data files
+*.csv
+!submission_final_lgb.csv
+*.xlsx
+
+# Notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
